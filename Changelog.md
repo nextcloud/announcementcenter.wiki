@@ -1,5 +1,5 @@
 **:soon: Upcoming**
- * Releases: **2.0 (Nextcloud Next)**
+ * Releases: **2.0 (Nextcloud 10)**
  * Changelog:
    + ✅ [Comments for announcements](https://github.com/nextcloud/announcementcenter/issues/12)
    + ✅ [Option for activity and notification creation](https://github.com/nextcloud/announcementcenter/issues/15)
