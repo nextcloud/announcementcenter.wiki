@@ -19,6 +19,7 @@
   rm -rf ~/packaging/announcementcenter/.github
   rm ~/packaging/announcementcenter/l10n/l10n.pl
   rm ~/packaging/announcementcenter/CONTRIBUTING.md 
+  rm ~/packaging/announcementcenter/issue_template.md 
   rm ~/packaging/announcementcenter/README.md 
   rm ~/packaging/announcementcenter/.gitattributes 
   rm ~/packaging/announcementcenter/.gitignore 
