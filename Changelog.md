@@ -5,7 +5,7 @@
 
 ### 📑 Changelog:
  * Since 2.0.0-RC1:
-   + 🔧 [New app icon](https://github.com/nextcloud/announcementcenter/pull/25)
+   + 🔧 [New app icon (mega phone 📣 instead of a speaker 🔈)](https://github.com/nextcloud/announcementcenter/pull/25)
    + 🐞 [Announcements can not be read by normal users](https://github.com/nextcloud/announcementcenter/pull/22)
    + 🐞 [Notifications are not working for administrators](https://github.com/nextcloud/announcementcenter/pull/27)
  * Since 1.1:
