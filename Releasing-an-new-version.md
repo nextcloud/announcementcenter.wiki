@@ -36,6 +36,7 @@
   ```
   cd ~/packaging/
   zip -r announcementcenter-{version}.zip .
+  tar -zcvf announcementcenter-2.0.0.tar.gz announcementcenter
   cd -
   ```
 
