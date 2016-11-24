@@ -1,4 +1,16 @@
-## :soon: Upcoming
+## 3.0.0
+ℹ️ Server: **Nextcloud 11** &mdash; 📆 _Nov 24th, 2016_
+
+### 📑 Changelog:
+ * Since 2.0.0:
+   + 🔧 [Require Nextcloud 11](https://github.com/nextcloud/announcementcenter/pull/56)
+   + 🔧 [Require PHP 5.6 or higher](https://github.com/nextcloud/announcementcenter/pull/36)
+   + ✅ [Update the relative timestamps to make them "live"](https://github.com/nextcloud/announcementcenter/pull/41)
+   + ✅ [Add an icon to the notification](https://github.com/nextcloud/announcementcenter/pull/43)
+   + ✅ [Highlight the user and subject in the notification](https://github.com/nextcloud/announcementcenter/pull/53)
+   + 🐞 [Add back support for multiline comments](https://github.com/nextcloud/announcementcenter/pull/45)
+   + 🐞 [Only notify users that already logged in](https://github.com/nextcloud/announcementcenter/pull/52)
+   + 🐞 [Prevent parse error on editing an HTML comment](https://github.com/nextcloud/announcementcenter/pull/34)
 
 ## 2.0.1
 ℹ️ Server: **Nextcloud 10** &mdash; 📆 _Nov 24th, 2016_
