@@ -8,35 +8,35 @@
 3. Copy the folder and remove development folders:
 
   ```sh
-  rm -rf ~/packaging/
-  mkdir ~/packaging/
-  cp -R . ~/packaging/announcementcenter/
-  rm -rf ~/packaging/announcementcenter/docs/
-  rm -rf ~/packaging/announcementcenter/l10n/templates/
-  rm -rf ~/packaging/announcementcenter/l10n/.tx/
-  rm -rf ~/packaging/announcementcenter/tests/
-  rm -rf ~/packaging/announcementcenter/.git
-  rm -rf ~/packaging/announcementcenter/.github
-  rm ~/packaging/announcementcenter/l10n/l10n.pl
-  rm ~/packaging/announcementcenter/CONTRIBUTING.md 
-  rm ~/packaging/announcementcenter/issue_template.md 
-  rm ~/packaging/announcementcenter/README.md 
-  rm ~/packaging/announcementcenter/.gitattributes 
-  rm ~/packaging/announcementcenter/.gitignore 
-  rm ~/packaging/announcementcenter/.scrutinizer.yml 
-  rm ~/packaging/announcementcenter/.travis.yml
+  rm -rf {packaging}/
+  mkdir {packaging}/
+  cp -R . {packaging}/announcementcenter/
+  rm -rf {packaging}/announcementcenter/docs/
+  rm -rf {packaging}/announcementcenter/l10n/templates/
+  rm -rf {packaging}/announcementcenter/l10n/.tx/
+  rm -rf {packaging}/announcementcenter/tests/
+  rm -rf {packaging}/announcementcenter/.git
+  rm -rf {packaging}/announcementcenter/.github
+  rm {packaging}/announcementcenter/l10n/l10n.pl
+  rm {packaging}/announcementcenter/CONTRIBUTING.md 
+  rm {packaging}/announcementcenter/issue_template.md 
+  rm {packaging}/announcementcenter/README.md 
+  rm {packaging}/announcementcenter/.gitattributes 
+  rm {packaging}/announcementcenter/.gitignore 
+  rm {packaging}/announcementcenter/.scrutinizer.yml 
+  rm {packaging}/announcementcenter/.travis.yml
   ```
 
 4. Sign the app:
   ```
-  ../../occ integrity:sign-app --privateKey=.../announcementcenter.key --certificate=.../announcementcenter.crt --path=.../packaging/announcementcenter
+  ../../occ integrity:sign-app --privateKey={keystore}/announcementcenter.key --certificate={keystore}/announcementcenter.crt --path={packaging}/announcementcenter
   ```
 
 5. Zip the folder:
   ```
-  cd ~/packaging/
+  cd {packaging}
   zip -r announcementcenter-{version}.zip .
-  tar -zcvf announcementcenter-2.0.0.tar.gz announcementcenter
+  tar -zcvf announcementcenter-{version}.tar.gz announcementcenter
   cd -
   ```
 
@@ -47,8 +47,9 @@
 
 7. Add the zip from packaging to the tag.
 
-8. Update changelog and download link in the appstore: https://apps.owncloud.com/content/show.php/Announcement+Center?content=173921
+8. Upload the release to the app store:
+  ```
+  openssl dgst -sha512 -sign {keystore}/announcementcenter.key {packaging}/announcementcenter-{version}.tar.gz | openssl base64
+  ```
 
-9. Ask Lukas for Approval/Official flag on the appstore :beers:
-
-10. Announce on twitter :mega:
+9. Announce on twitter :mega:
