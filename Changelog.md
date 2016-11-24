@@ -4,7 +4,7 @@
 ℹ️ Server: **Nextcloud 10** &mdash; 📆 _Nov 24th, 2016_
 
 ### 📑 Changelog:
- * Since 2.0.1:
+ * Since 2.0.0:
    + 🔧 [Require Nextcloud 10 disallowing Nextcloud 11](https://github.com/nextcloud/announcementcenter/pull/58)
    + 🐞 [Prevent parse error on editing an HTML comment]https://github.com/nextcloud/announcementcenter/pull/35)
 
