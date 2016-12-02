@@ -1,4 +1,10 @@
-## 3.0.0 (Nextcloud 11)
+## 3.1 (Nextcloud 11)
+📆 _Upcoming_
+
+   + 🔧 [Move activity implementation to new API](https://github.com/nextcloud/announcementcenter/pull/63)
+   + 🔧 [Move admin panel to new API](https://github.com/nextcloud/announcementcenter/pull/61)
+
+## 3.0 (Nextcloud 11)
 📆 _Nov 24th, 2016_
 
    + 🔧 [Require Nextcloud 11](https://github.com/nextcloud/announcementcenter/pull/56)
