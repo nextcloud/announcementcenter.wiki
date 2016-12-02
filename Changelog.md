@@ -1,6 +1,7 @@
 ## 3.1 (Nextcloud 11)
 📆 _Upcoming_
 
+   + ✅ [Mark notification as read when following its link](https://github.com/nextcloud/announcementcenter/pull/64)
    + 🔧 [Move activity implementation to new API](https://github.com/nextcloud/announcementcenter/pull/63)
    + 🔧 [Move admin panel to new API](https://github.com/nextcloud/announcementcenter/pull/61)
 
