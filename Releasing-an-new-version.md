@@ -1,55 +1,14 @@
-1. Increase the version in `appinfo/info.xml` and commit to stable branch
+1. Increase the version in `appinfo/info.xml` and commit to branch
 
 2. Tag the release:
   ```
-  git tag -a v{version} -m "Tagging the {version} release."
+  make release version={version}
   ```
 
-3. Copy the folder and remove development folders:
+3. Upload `build/artifacts/announcementcenter-{version}.tar.gz` to the tag
 
-  ```sh
-  rm -rf {packaging}/
-  mkdir {packaging}/
-  cp -R . {packaging}/announcementcenter/
-  rm -rf {packaging}/announcementcenter/docs/
-  rm -rf {packaging}/announcementcenter/l10n/templates/
-  rm -rf {packaging}/announcementcenter/l10n/.tx/
-  rm -rf {packaging}/announcementcenter/tests/
-  rm -rf {packaging}/announcementcenter/.git
-  rm -rf {packaging}/announcementcenter/.github
-  rm {packaging}/announcementcenter/l10n/l10n.pl
-  rm {packaging}/announcementcenter/CONTRIBUTING.md 
-  rm {packaging}/announcementcenter/issue_template.md 
-  rm {packaging}/announcementcenter/README.md 
-  rm {packaging}/announcementcenter/.gitattributes 
-  rm {packaging}/announcementcenter/.gitignore 
-  rm {packaging}/announcementcenter/.scrutinizer.yml 
-  rm {packaging}/announcementcenter/.travis.yml
-  ```
+4. Create the release on the appstore:
+    * URL: https://github.com/nextcloud/announcementcenter/releases/download/v{version}/announcementcenter-{version}.tar.gz
+    * Signature from terminal output
 
-4. Sign the app:
-  ```
-  ../../occ integrity:sign-app --privateKey={keystore}/announcementcenter.key --certificate={keystore}/announcementcenter.crt --path={packaging}/announcementcenter
-  ```
-
-5. Zip the folder:
-  ```
-  cd {packaging}
-  zip -r announcementcenter-{version}.zip .
-  tar -zcvf announcementcenter-{version}.tar.gz announcementcenter
-  cd -
-  ```
-
-6. Push the tag and the stable branch:
-  ```
-  git push origin v{version} stable9
-  ```
-
-7. Add the zip from packaging to the tag.
-
-8. Upload the release to the app store:
-  ```
-  openssl dgst -sha512 -sign {keystore}/announcementcenter.key {packaging}/announcementcenter-{version}.tar.gz | openssl base64
-  ```
-
-9. Announce on twitter :mega:
+5. Announce on twitter :mega:
